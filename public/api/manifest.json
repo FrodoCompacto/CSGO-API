@@ -1,6 +1,6 @@
 {
-  "version": "25425e15ad771d14a3a120e0e3c886d4aeaa6762",
-  "generated_at": "2026-11-30T17:40:08.870Z",
+  "version": "cedb47f6edaaeba608ccad25cbd8dafdd22bd12b",
+  "generated_at": "2026-12-02T00:37:44.100Z",
   "languages": [
     "en",
     "pt-BR"
@@ -191,5 +191,5 @@
       }
     }
   },
-  "manifest_sha256": "75729695ed037fe59684cab9757bbf0f1ceac0ce0e45545c6bf40c6f49d8463e"
+  "manifest_sha256": "b20a30621f5e34992cc8e10e2f0b59fc7072571a5290c1f93bda2b7ff36ed8d5"
 }
